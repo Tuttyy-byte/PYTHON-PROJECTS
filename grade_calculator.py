@@ -1,7 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
 
-# Demonstration scale only; replace with your school's official grading scale.
 GRADE_EQUIVALENTS = {
     1.00: "100%", 1.25: "94–96%", 1.50: "91–93%",
     1.75: "88–90%", 2.00: "85–87%", 2.25: "82–84%",
@@ -25,7 +24,7 @@ def calculate_grade():
     try:
         grade = round(float(grade_text), 2)
     except ValueError:
-        messagebox.showerror("Invalid Grade", "Enter a number such as 1.00.")
+        messagebox.showerror("Invalid Grade", "Enter a valid number such as 1.00.")
         grade_entry.focus()
         return
 
