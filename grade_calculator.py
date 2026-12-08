@@ -57,7 +57,7 @@ root.configure(bg="#f2efff")
 tk.Label(root, text="COLLEGE GRADE CALCULATOR",
          font=("Arial", 17, "bold"), bg="#f2efff",
          fg="#4b2e83").pack(pady=(25, 8))
-tk.Label(root, text="Enter your name and college grade",
+tk.Label(root, text="Enter your name and grade",
          font=("Arial", 10), bg="#f2efff",
          fg="#555555").pack(pady=(0, 22))
 
