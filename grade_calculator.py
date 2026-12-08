@@ -49,7 +49,7 @@ def clear_fields():
     name_entry.focus()
 
 root = tk.Tk()
-root.title("College Grade Equivalent Calculator")
+root.title("College Grade Calculator")
 root.geometry("480x520")
 root.resizable(False, False)
 root.configure(bg="#f2efff")
